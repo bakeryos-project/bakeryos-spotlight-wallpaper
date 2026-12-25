@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=BakeryOS Spotlight
+GenericName=Wallpaper
+Comment=Daily rotating desktop wallpaper from your photo library
+Exec=bakeryos-spotlight
+Icon=org.bakeryos.spotlight
+Terminal=false
+Type=Application
+Categories=Utility;System;
+Keywords=GTK;wallpaper;background;spotlight;photos;
+NoDisplay=true
+StartupNotify=true

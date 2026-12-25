@@ -1,0 +1,11 @@
+[Unit]
+Description=Run BakeryOS Spotlight once per day
+
+[Timer]
+OnBootSec=2min
+OnCalendar=daily
+Persistent=true
+Unit=bakeryos-spotlight.service
+
+[Install]
+WantedBy=timers.target

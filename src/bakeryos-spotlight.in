@@ -1,0 +1,15 @@
+#!@PYTHON@
+import os
+import sys
+
+sys.path.insert(0, "@MODULEDIR@")
+
+_here = os.path.dirname(os.path.realpath(__file__))
+for _candidate in (os.path.join(_here, "../src"), os.path.join(_here, "../../src")):
+    if os.path.isdir(os.path.join(_candidate, "bakeryos_spotlight")):
+        sys.path.insert(0, os.path.abspath(_candidate))
+        break
+
+from bakeryos_spotlight.main import main
+
+sys.exit(main())

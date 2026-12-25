@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.bakeryos.spotlight</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>BakeryOS Spotlight</name>
+  <summary>Daily rotating desktop wallpaper from your photo library</summary>
+  <description>
+    <p>A small GTK4/libadwaita wallpaper manager in the style of Windows
+    Spotlight. Add photos from files, browse your library in a grid,
+    preview any photo, and let BakeryOS pick one new background per
+    day. Imported photos are copied into your private Spotlight
+    library so the originals stay untouched.</p>
+  </description>
+  <developer id="org.bakeryos">
+    <name>smtdfc</name>
+  </developer>
+  <launchable type="desktop-id">org.bakeryos.spotlight.desktop</launchable>
+  <provides>
+    <binary>bakeryos-spotlight</binary>
+  </provides>
+  <categories>
+    <category>Utility</category>
+    <category>System</category>
+  </categories>
+  <releases>
+    <release version="0.1.0" date="2026-12-22">
+      <description>
+        <p>Initial release: photo library manager with daily seeded
+        rotation and a systemd user timer template.</p>
+      </description>
+    </release>
+  </releases>
+  <url type="homepage">https://github.com/bakeryos-project/bakeryos-spotlight-wallpaper</url>
+  <url type="bugtracker">https://github.com/bakeryos-project/bakeryos-spotlight-wallpaper/issues</url>
+</component>
